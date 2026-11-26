@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-26T00:00:00.000Z",
+  "title": "Design System: Aura Showroom",
+  "extensions": {
+    "colorMeta": {
+      "crimson": {
+        "role": "primary",
+        "displayName": "Performance Crimson",
+        "canonical": "oklch(57% 0.26 27)",
+        "tonalRamp": [
+          "#4a0409",
+          "#7d0a12",
+          "#b3121d",
+          "#e11d2a",
+          "#ea4954",
+          "#f27982",
+          "#f8abb0",
+          "#fcdbde"
+        ]
+      },
+      "obsidian": {
+        "role": "neutral",
+        "displayName": "Obsidian Dark",
+        "canonical": "oklch(14% 0.005 285)",
+        "tonalRamp": [
+          "#050506",
+          "#0a0a0c",
+          "#161619",
+          "#27272c",
+          "#48484f",
+          "#76767e",
+          "#b2b2b8",
+          "#eaebee"
+        ]
+      },
+      "editorial": {
+        "role": "neutral",
+        "displayName": "Editorial Off-White",
+        "canonical": "oklch(96% 0.004 95)",
+        "tonalRamp": [
+          "#1c1c1b",
+          "#3e3e3b",
+          "#6e6e69",
+          "#a6a6a0",
+          "#d5d5d0",
+          "#f4f4f2",
+          "#fafaf9",
+          "#ffffff"
+        ]
+      },
+      "charcoal": {
+        "role": "neutral",
+        "displayName": "Charcoal Ink",
+        "canonical": "oklch(17% 0.005 285)",
+        "tonalRamp": [
+          "#080809",
+          "#111113",
+          "#222226",
+          "#39393e",
+          "#5e5e66",
+          "#8e8e97",
+          "#c4c4cb",
+          "#f1f1f3"
+        ]
+      },
+      "slate-muted": {
+        "role": "neutral",
+        "displayName": "Muted Slate",
+        "canonical": "oklch(52% 0.01 260)",
+        "tonalRamp": [
+          "#1a1a1c",
+          "#343438",
+          "#525256",
+          "#6e6e73",
+          "#8e8e93",
+          "#aeaeb2",
+          "#d1d1d6",
+          "#f2f2f7"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Primary hero statements and section marquee titles."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headers, consultation titles, and major vehicle names."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card titles, modal headers, and vehicle names in catalog cards."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Editorial descriptions, vehicle narrative, and form input labels."
+      },
+      "label": {
+        "displayName": "Label / Telemetry",
+        "purpose": "Numeric section indices, horsepower/mileage telemetry, badges, and metadata tags."
+      }
+    },
+    "shadows": [
+      {
+        "name": "liquid-glass-dark",
+        "value": "0 8px 32px 0 rgba(0, 0, 0, 0.25), inset 0 1px 0 0 rgba(255, 255, 255, 0.25)",
+        "purpose": "Floating dark glass card elevation with specular top highlight."
+      },
+      {
+        "name": "liquid-glass-light",
+        "value": "0 8px 32px 0 rgba(0, 0, 0, 0.08), inset 0 1px 0 0 rgba(255, 255, 255, 0.8)",
+        "purpose": "Frosted white glass card elevation."
+      },
+      {
+        "name": "crimson-glow",
+        "value": "0 8px 24px rgba(225, 29, 42, 0.35)",
+        "purpose": "Primary button action hover elevation."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-reveal",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Curated reveal curve for cards, hero elements, and layout animations."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "High-impact conversion button with crimson gradient fill and hover shimmer.",
+      "html": "<button class=\"ds-btn-primary\"><span class=\"ds-btn-primary-text\">INQUIRE VEHICLE</span></button>",
+      "css": ".ds-btn-primary { position: relative; display: inline-flex; align-items: center; justify-content: center; background: #E11D2A; color: #FFFFFF; font-family: var(--font-inter, sans-serif); font-size: 14px; font-weight: 600; padding: 12px 24px; border-radius: 9999px; border: 1px solid rgba(255, 255, 255, 0.3); box-shadow: 0 8px 24px rgba(225, 29, 42, 0.35); cursor: pointer; transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1); overflow: hidden; } .ds-btn-primary:hover { background: #c91824; transform: translateY(-1px) scale(1.02); box-shadow: 0 12px 32px rgba(225, 29, 42, 0.5); } .ds-btn-primary:active { transform: scale(0.98); }"
+    },
+    {
+      "name": "Glass Dark Button",
+      "kind": "button",
+      "refersTo": "button-glass-dark",
+      "description": "Floating liquid glass capsule button for secondary actions on dark surfaces.",
+      "html": "<button class=\"ds-btn-glass-dark\"><span>EXPLORE UNITS</span></button>",
+      "css": ".ds-btn-glass-dark { position: relative; display: inline-flex; align-items: center; justify-content: center; background: linear-gradient(135deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.06) 100%); color: #F4F4F2; font-family: var(--font-inter, sans-serif); font-size: 14px; font-weight: 500; padding: 12px 24px; border-radius: 9999px; border: 1px solid rgba(255, 255, 255, 0.22); backdrop-filter: blur(16px) saturate(180%); -webkit-backdrop-filter: blur(16px) saturate(180%); box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15), inset 0 1px 1px rgba(255, 255, 255, 0.35); cursor: pointer; transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1); } .ds-btn-glass-dark:hover { background: rgba(255, 255, 255, 0.14); border-color: rgba(255, 255, 255, 0.4); transform: scale(1.02); }"
+    },
+    {
+      "name": "Dark Glass Container",
+      "kind": "card",
+      "refersTo": "card-glass-dark",
+      "description": "Multi-layer obsidian glass card with top specular light highlight.",
+      "html": "<div class=\"ds-card-dark\"><div class=\"ds-card-dark-sheen\"></div><div class=\"ds-card-dark-content\"><h4>Curated Acquisition</h4><p>Private inspection and procurement for bespoke exotic units.</p></div></div>",
+      "css": ".ds-card-dark { position: relative; background: rgba(18, 18, 22, 0.52); color: #F4F4F2; border-radius: 24px; padding: 32px; border: 1px solid rgba(255, 255, 255, 0.18); backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px) saturate(180%); box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.25); overflow: hidden; transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1); } .ds-card-dark:hover { transform: translateY(-4px); } .ds-card-dark-sheen { position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent); pointer-events: none; } .ds-card-dark-content h4 { font-family: var(--font-plus-jakarta, sans-serif); font-size: 1.25rem; font-weight: 700; margin: 0 0 8px 0; color: #FFFFFF; } .ds-card-dark-content p { font-family: var(--font-inter, sans-serif); font-size: 0.875rem; color: #6E6E73; margin: 0; line-height: 1.5; }"
+    },
+    {
+      "name": "Light Glass Container",
+      "kind": "card",
+      "refersTo": "card-glass-light",
+      "description": "Frosted white card for editorial showcase and vehicle inventory tiles.",
+      "html": "<div class=\"ds-card-light\"><div class=\"ds-card-light-sheen\"></div><div class=\"ds-card-light-content\"><h4>Monograph Preview</h4><p>Detailed performance benchmarks and factory delivery options.</p></div></div>",
+      "css": ".ds-card-light { position: relative; background: rgba(255, 255, 255, 0.65); color: #111113; border-radius: 24px; padding: 24px; border: 1px solid rgba(255, 255, 255, 0.7); backdrop-filter: blur(24px) saturate(180%); -webkit-backdrop-filter: blur(24px) saturate(180%); box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.8); overflow: hidden; transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1); } .ds-card-light:hover { transform: translateY(-4px); } .ds-card-light-sheen { position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.9), transparent); pointer-events: none; } .ds-card-light-content h4 { font-family: var(--font-plus-jakarta, sans-serif); font-size: 1.125rem; font-weight: 700; margin: 0 0 6px 0; color: #111113; } .ds-card-light-content p { font-family: var(--font-inter, sans-serif); font-size: 0.875rem; color: #6E6E73; margin: 0; line-height: 1.5; }"
+    },
+    {
+      "name": "Glass Input Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Minimal frosted text input with crimson focus border and subtle inset glow.",
+      "html": "<input type=\"text\" class=\"ds-input-field\" placeholder=\"Full Name\" />",
+      "css": ".ds-input-field { width: 100%; box-sizing: border-box; background: rgba(255, 255, 255, 0.05); color: #F4F4F2; font-family: var(--font-inter, sans-serif); font-size: 14px; padding: 12px 16px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.15); outline: none; transition: all 0.2s ease; } .ds-input-field::placeholder { color: #6E6E73; } .ds-input-field:focus { border-color: #E11D2A; box-shadow: 0 0 0 1px #E11D2A; }"
+    },
+    {
+      "name": "Telemetry Badge",
+      "kind": "chip",
+      "refersTo": "chip-telemetry",
+      "description": "Precision monochrome badge displaying vehicle status and engine telemetry.",
+      "html": "<span class=\"ds-chip\"><span class=\"ds-chip-dot\"></span>720 HP • V8 TWIN-TURBO</span>",
+      "css": ".ds-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border-radius: 9999px; background: rgba(0, 0, 0, 0.6); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.2); font-family: var(--font-jetbrains-mono, monospace); font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: #FFFFFF; } .ds-chip-dot { width: 6px; height: 6px; border-radius: 9999px; background: #E11D2A; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Alpine Obsidian Atelier",
+    "overview": "Aura Showroom unites Swiss Editorial Automotive discipline with multi-layered Liquid Glassmorphism. Vehicles are presented not as inventory rows, but as curated mechanical sculpture in an architectural gallery space. Extreme tonal shifts between deep obsidian night and warm gallery daylight create visceral pacing across sections, anchored by razor-sharp Swiss typography and high-specular glass refractivity.\n\nThe experience alternates between contemplative luxury and mechanical intensity. The dark environment evokes an exclusive nocturnal hangar with ambient lighting reflections, while the light editorial sections frame technical specifications and provenance with the rigor of an architectural monograph. Generic automotive dealership tropes—cluttered badge matrices, loud pricing ribbons, and saturated neon gradients—are explicitly rejected.",
+    "keyCharacteristics": [
+      "Extreme bi-polar contrast: Nocturnal Obsidian (#0A0A0C) against Curated Gallery White (#F4F4F2).",
+      "Layered liquid glass optics with physical specular borders and high-blur backdrops.",
+      "Asymmetrical editorial typography with compact line heights and expanded technical monospaces.",
+      "Punctual high-energy crimson accents reserved strictly for focal conversions and status pulses.",
+      "Organic continuous motion driven by custom cubic-bezier curves and smooth scroll choreography."
+    ],
+    "rules": [
+      {
+        "name": "The Rarity of Crimson Rule",
+        "body": "Performance Crimson is strictly limited to ≤5% of screen area at any given instant. Its visual punch stems exclusively from isolation against monochrome backgrounds.",
+        "section": "colors"
+      },
+      {
+        "name": "The Surface Polarity Rule",
+        "body": "Obsidian and Editorial Off-White never blend into mid-tone grays. Sections transition between pure dark and pure light to preserve crisp architectural boundaries.",
+        "section": "colors"
+      },
+      {
+        "name": "The Telemetry Rule",
+        "body": "All quantitative metrics (HP, CC, km, year, price, section numbers) must render in JetBrains Mono. Numbers are telemetry, not prose.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tight-Display Rule",
+        "body": "Headings in Plus Jakarta Sans must use negative tracking (-0.02em to -0.03em) and line-heights ≤ 1.15 to maintain dense editorial gravity.",
+        "section": "typography"
+      },
+      {
+        "name": "The Specular Rim Rule",
+        "body": "Every glass card must feature a 1px specular top highlight gradient (via-white/40 on dark, via-white/90 on light). Glass without a specular edge looks dirty, not refractive.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Dual-Filter Rule",
+        "body": "Backdrop blur (blur(20px)) must always pair with color saturation (saturate(180%)) to prevent murky desaturation behind glass panes.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do maintain extreme section-level contrast between Obsidian Dark (#0A0A0C) and Editorial Off-White (#F4F4F2).",
+      "Do format technical numbers, units (HP, CC, Km/h), and section numbers in JetBrains Mono.",
+      "Do include specular rim highlights (inset 0 1px 0 0 rgba(255,255,255,0.25+)) on all glass cards.",
+      "Do reserve Performance Crimson (#E11D2A) for primary calls to action, badges, and focus states.",
+      "Do use custom cubic-bezier timing [0.22, 1, 0.36, 1] for all transitions and card interactions."
+    ],
+    "donts": [
+      "Don't use muddy middle-gray backgrounds; never dilute the black-and-white editorial contrast.",
+      "Don't use flat opaque card containers without glassmorphism blur and rim illumination.",
+      "Don't apply Performance Crimson to large background fills or decorative headers.",
+      "Don't introduce generic icon library buttons without capsule padding and specular bevels.",
+      "Don't render automotive telemetry in proportional body typefaces."
+    ]
+  }
+}
